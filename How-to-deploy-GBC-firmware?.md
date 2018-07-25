@@ -1,5 +1,11 @@
 # Overview
 
+
+## How To's
+- [How to coreboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
+- [How to LinuxBoot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-LinuxBoot%3F)
+- [How to systemboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot)%3F)
+
 #### Go Initramnfs
 
 In order to setup systemboot properly it needs to be bundled into u-root.
