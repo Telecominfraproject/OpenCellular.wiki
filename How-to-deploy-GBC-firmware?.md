@@ -1,10 +1,19 @@
 # Overview
 ![](https://raw.githubusercontent.com/wiki/Telecominfraproject/OpenCellular/oc-firmware-overview.png)
 
+Open Cellular platforms use coreboot to initialize hardware and LinuxBoot to boot the target OS.
+
+coreboot (https://www.coreboot.org (http://coreboot.org/)) is a small firmware core that is used to initialize critical hardware components, such as processor and DRAM. After hardware is sufficiently initialized, coreboot will load an embedded “payload” into memory and execute it. The payload used in Open Cellular is LinuxBoot (https://www.linuxboot.org (https://www.linuxboot.org/)) which consists of a Linux kernel and an initramfs (an embedded environment) that serves to load the final OS target from either local storage or via network.
+
+Coreboot is duplicated in the Open Cellular github repository under firmware/coreboot: https://github.com/Telecominfraproject/OpenCellular/tree/master/firmware/coreboot
+
+
 ## How To's
 - [How to coreboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
 - [How to LinuxBoot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-LinuxBoot%3F)
 - [How to systemboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot)%3F)
+
+
 
 #### Go Initramnfs
 
