@@ -20,3 +20,7 @@ go get ./...
 go build u-root.go
 ```
 
+##### Build an Initramfs for common LinuxBoot usage
+```bash
+GOARCH=<arch> ./u-root -build bb -format cpio -o initramfs.cpio cmds/*
+```
