@@ -1,5 +1,5 @@
 # Overview
-
+![](https://raw.githubusercontent.com/wiki/Telecominfraproject/OpenCellular/oc-firmware-overview.png)
 
 ## How To's
 - [How to coreboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
