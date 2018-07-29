@@ -6,6 +6,12 @@ Any Linux OS should work but starting with an Ubuntu 16.04/18.04 should be fine.
 sudo apt-get install -y bison build-essential curl flex git gnat-5 libncurses5-dev m4 zlib1g-dev libgmp-dev libcrypto-dev
 ```
 
+#### Required Tools
+
+-   [VPD tool](https://chromium.googlesource.com/chromiumos/platform/vpd/)
+-   [cbfstool](https://github.com/coreboot/coreboot/tree/master/util/cbfstool)
+-   [flashrom](https://review.coreboot.org/flashrom.git)
+
 # coreboot
 coreboot is an extended firmware platform that delivers a lightning fast and secure boot experience on modern computers and embedded systems. As an Open Source project it provides auditability and maximum control over technology.
 
@@ -91,16 +97,6 @@ flashrom --fmap -i RW_SECTION_B -w coreboot.rom
 For coreboot firmware boot options are implemented through VPD.
 Now if we want to write some boot options from the OS in order to
 describe the boot setup.
-
-#### Required Tools
-
--   [VPD tool](https://chromium.googlesource.com/chromiumos/platform/vpd/)
--   [cbfstool](https://github.com/coreboot/coreboot/tree/master/util/cbfstool)
--   [flashrom](https://review.coreboot.org/flashrom.git)
-
-#### Set RO factory data
-
-Set the boot device where the boot configuration file is located
 
 ##### Add RO VPD entries to file
 
