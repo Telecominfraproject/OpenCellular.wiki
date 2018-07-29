@@ -74,7 +74,7 @@ Fist of all build the coreboot image. The build version "1" is incrementally inc
 ```
 
 ## Updates
-Updates can simply applied by using Google's flashrom tool.
+Updates can simply applied by using the coreboot flashrom tool and applying this [patch](https://review.coreboot.org/#/c/flashrom/+/23203/).
 
 ##### Update FW partition A
 ```bash
