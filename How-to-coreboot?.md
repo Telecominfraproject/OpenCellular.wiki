@@ -96,12 +96,12 @@ flashrom --fmap -i RW_SECTION_B -w coreboot.rom
 
 For coreboot firmware boot options are implemented through VPD.
 Now if we want to write some boot options from the OS in order to
-describe the boot setup.
+describe the boot setup. VPD does not support error correction or checksums!
 
 ##### Add RO VPD entries to file
 
 ```bash
-vpd -f build/coreboot.rom -i RO_VPD -O -s "Boot0000"='{"device_path": "/dev/sda1", "bc_file": "/boot/bc.img", "bc_name": "test"}'
+vpd -f build/coreboot.rom -i RO_VPD -O -s "foo"='blah'
 ```
 
 #### Set RW options inside the OS
@@ -109,5 +109,5 @@ vpd -f build/coreboot.rom -i RO_VPD -O -s "Boot0000"='{"device_path": "/dev/sda1
 Inside the running OS the RW VPD values can be easily written:
 
 ```bash
-vpd -i "RW_VPD" -O -s "Boot0001"='{"device_path": "/dev/sda1", "bc_file": "/boot/bc.img", "bc_name": "test"}'
+vpd -i "RW_VPD" -O -s "foo"='blah'
 ```
