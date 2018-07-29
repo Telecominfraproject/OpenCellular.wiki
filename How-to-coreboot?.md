@@ -81,7 +81,7 @@ Updates can simply applied by using Google's flashrom tool.
 flashrom --fmap -i RW_SECTION_A -w coreboot.rom
 ```
 
-##### Update FW partition A
+##### Update FW partition B
 ```bash
 flashrom --fmap -i RW_SECTION_B -w coreboot.rom
 ```
