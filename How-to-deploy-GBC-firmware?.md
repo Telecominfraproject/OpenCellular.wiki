@@ -12,9 +12,9 @@ Coreboot is duplicated in the Open Cellular github repository under firmware/cor
 - [How to LinuxBoot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-LinuxBoot%3F)
 - [How to systemboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot)%3F)
 
-## Rotundu
+## Build a Rotundu image
 
-## Elgon
+## Build a Elgon image
 
 ## SeaBIOS payload
 
