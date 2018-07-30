@@ -113,6 +113,9 @@ Can be enabled via Payload -> Seabios in the coreboot menuconfig:
 ![](https://github.com/Telecominfraproject/OpenCellular/wiki/seabios_payload.png)
 
 #### LinuxBoot payload
+Can be enabled via Payload -> LinuxBoot in the coreboot menuconfig:
+
+![](https://github.com/Telecominfraproject/OpenCellular/wiki/linuxboot_payload.png)
 
 #### Systemboots VerifiedBoot payload
 
@@ -121,7 +124,7 @@ Can be enabled via Payload -> Seabios in the coreboot menuconfig:
 ```bash
 make
 ```
-Afterwards you can create production keys and sign the image, for more information take a peek at the coreboot howto.
+Afterwards you can create production keys, sign the image and flash it on the SPI flash. More information can be found at the coreboot howto.
 
 ## Build a Elgon image
 
