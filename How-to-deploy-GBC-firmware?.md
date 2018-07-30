@@ -1,5 +1,4 @@
 # Overview
-![](https://raw.githubusercontent.com/wiki/Telecominfraproject/OpenCellular/oc-firmware-overview.png)
 
 Open Cellular platforms use coreboot to initialize hardware and LinuxBoot to boot the target OS.
 
