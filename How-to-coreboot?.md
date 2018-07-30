@@ -12,6 +12,12 @@ sudo apt-get install -y bison build-essential curl flex git gnat-5 libncurses5-d
 -   [cbfstool](https://github.com/coreboot/coreboot/tree/master/util/cbfstool)
 -   [flashrom](https://review.coreboot.org/flashrom.git)
 
+#### Linux Kernel Drivers
+coreboot already integrates really well with the Linux Kernel. There are option for VPD/LOG and coreboot table.
+You can activate them by menuconfig (Firmware Drivers -> Google Firmware Drivers).
+
+
+
 # coreboot
 coreboot is an extended firmware platform that delivers a lightning fast and secure boot experience on modern computers and embedded systems. As an Open Source project it provides auditability and maximum control over technology.
 
