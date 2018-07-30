@@ -13,6 +13,7 @@ This project started as a personal experiment under github.com/insomniacslk/syst
 The next sections go into further details.
 
 ## verifiedboot
+![](https://raw.githubusercontent.com/wiki/Telecominfraproject/OpenCellular/oc-firmware-overview.png)
 
 Is a booter tool which loads a boot configuration by given NVRAM variables and executes into the OS in a secure manner. This is done by using verified and measured boot process.
 
