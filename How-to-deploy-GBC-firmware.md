@@ -16,8 +16,11 @@ Coreboot is duplicated in the Open Cellular github repository under firmware/cor
 In order to build the image follow the setup instructions in - [How to coreboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
 
 ### Put the binaries in the right place
+You will need binaries which should be stored under 3rdparty/blobs/mainboard/opencellular/<board>
+in the coreboot root directory.
 
 ### Set the config
+Choose one of the matching configs in release/dev mode depending on the SPI flash size.
 
 ##### dev config 8MB
 ```
