@@ -101,7 +101,16 @@ Write the configuration to the .config file in the coreboot root directory and r
 make menuconfig
 ```
 
-### Building the Image
+### Choose a payload
+Payload can be choosen via menuconfig.
+
+#### SeaBIOS payload
+
+#### LinuxBoot payload
+
+#### Systemboots VerifiedBoot payload
+
+### Build the Image
 
 ```bash
 make
@@ -109,12 +118,6 @@ make
 Afterwards you can create production keys and sign the image, for more information take a peek at the coreboot howto.
 
 ## Build a Elgon image
-
-## SeaBIOS payload
-
-## LinuxBoot payload
-
-## Systemboots VerifiedBoot payload
 
 ### Go Initramnfs
 
