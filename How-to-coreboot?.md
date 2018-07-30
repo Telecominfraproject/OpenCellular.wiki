@@ -14,9 +14,10 @@ sudo apt-get install -y bison build-essential curl flex git gnat-5 libncurses5-d
 
 #### Linux Kernel Drivers
 coreboot already integrates really well with the Linux Kernel. There are option for VPD/LOG and coreboot table.
-You can activate them by menuconfig (Firmware Drivers -> Google Firmware Drivers).
 
+You can activate them by menuconfig (Firmware Drivers -> Google Firmware Drivers):
 
+![](https://raw.githubusercontent.com/wiki/Telecominfraproject/OpenCellular/linux_coreboot_drivers.png)
 
 # coreboot
 coreboot is an extended firmware platform that delivers a lightning fast and secure boot experience on modern computers and embedded systems. As an Open Source project it provides auditability and maximum control over technology.
