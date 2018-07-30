@@ -12,9 +12,17 @@ Coreboot is duplicated in the Open Cellular github repository under firmware/cor
 - [How to LinuxBoot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-LinuxBoot%3F)
 - [How to systemboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot)%3F)
 
+## Rotundu
 
+## Elgon
 
-#### Go Initramnfs
+## SeaBIOS payload
+
+## LinuxBoot payload
+
+## Systemboots VerifiedBoot payload
+
+### Go Initramnfs
 
 In order to setup systemboot properly it needs to be bundled into u-root.
 
