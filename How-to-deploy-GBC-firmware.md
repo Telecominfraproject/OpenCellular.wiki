@@ -8,12 +8,12 @@ Coreboot is duplicated in the Open Cellular github repository under firmware/cor
 
 
 ## How To's
-- [How to coreboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
-- [How to LinuxBoot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-LinuxBoot%3F)
-- [How to systemboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot)%3F)
+- [How to coreboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
+- [How to LinuxBoot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-LinuxBoot%3F)
+- [How to systemboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot)%3F)
 
 ## Build a Rotundu image
-In order to build the image follow the setup instructions in - [How to coreboot?](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
+In order to build the image follow the setup instructions in - [How to coreboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
 
 ### Put the binaries in the right place
 
@@ -95,6 +95,8 @@ CONFIG_NO_GFX_INIT=y
 CONFIG_DEFAULT_CONSOLE_LOGLEVEL_6=y
 CONFIG_PAYLOAD_NONE=y
 ```
+
+Write the configuration to the .config file in the coreboot root directory and then execute make menuconfig and save the configuration.
 
 ## Build a Elgon image
 
