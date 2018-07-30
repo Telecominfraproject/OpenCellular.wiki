@@ -108,6 +108,9 @@ make menuconfig
 Payload can be choosen via menuconfig.
 
 #### SeaBIOS payload
+Can be enabled via Payload -> Seabios in the coreboot menuconfig:
+
+![](https://github.com/Telecominfraproject/OpenCellular/wiki/seabios_payload.png)
 
 #### LinuxBoot payload
 
@@ -122,51 +125,4 @@ Afterwards you can create production keys and sign the image, for more informati
 
 ## Build a Elgon image
 
-### Go Initramnfs
-
-In order to setup systemboot properly it needs to be bundled into u-root.
-
-##### 6) Generate initramfs
-
-Select the right architecture via GOARCH environment variable.
-Keep in mind to select the right kexec binary.
-
-```bash
-GOARCH=arm64 ./u-root -build bb -files "kexec-arm64:sbin/kexec-arm64" -files "public_key.pem:etc/security/key.pem" -format cpio -o initramfs.cpio cmds/init path/to/systemboot/verifiedboot/dir path/to/systemboot/uinit/dir
-```
-
-##### 7) Compress initramfs
-
-In order to reduce the size we compress it with XZ.
-
-```bash
-xz -9 --check=crc32 --lzma2=dict=1MiB initramfs.cpio
-```
-
-#### Glue it together
-
-Now we are throwing everything together into our coreboot image.
-
-##### 8) Configure coreboot for LinuxBoot support
-
-```bash
-make menuconfig
-```
-
-##### 9) Overwrite the coreboot config var
-
-```bash
-echo 'CONFIG_PAYLOAD_USERSPACE="path/to/initramfs.cpio.xz"' > .config
-```
-
-##### 10) Build coreboot
-
-```bash
-make
-```
-
-##### 11) Add RO_VPD region to coreboot
-
-```bash
-./vpd -f build/coreboot.rom -O -i RO_VPD -s "Boot0000"='{"device_path": "/dev/sda1", "bc_file": "/boot/bc.img", "bc_name": "test"}'
-```
+TBD
