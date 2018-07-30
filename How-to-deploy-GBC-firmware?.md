@@ -17,9 +17,9 @@ In order to build the image follow the setup instructions in - [How to coreboot?
 
 ### Put the binaries in the right place
 
-### Obtain the DEV/RELEASE config
+### Set the config
 
-##### DEV CONFIG
+##### dev config 8MB
 ```
 CONFIG_VENDOR_OPENCELLULAR=y
 CONFIG_FSP_FILE="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fsp/baytrail/BAYTRAIL_FSP.fd"
@@ -36,7 +36,7 @@ CONFIG_DEFAULT_CONSOLE_LOGLEVEL_8=y
 CONFIG_PAYLOAD_NONE=y
 ```
 
-##### RELEASE CONFIG
+##### release config 8MB
 ```CONFIG_VENDOR_OPENCELLULAR=y
 CONFIG_FSP_FILE="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fsp/baytrail/BAYTRAIL_FSP.fd"
 CONFIG_HAVE_IFD_BIN=y
@@ -46,6 +46,48 @@ CONFIG_VBOOT=y
 CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fd_8M.bin"
 CONFIG_NO_POST=y
 CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"                                                                                                            
+CONFIG_LOCK_MANAGEMENT_ENGINE=y
+CONFIG_HAVE_FSP_BIN=y
+CONFIG_NO_GFX_INIT=y
+# CONFIG_DRIVERS_INTEL_WIFI is not set
+CONFIG_DEFAULT_CONSOLE_LOGLEVEL_6=y
+CONFIG_PAYLOAD_NONE=y
+```
+
+##### dev config 16MB
+```
+CONFIG_VENDOR_OPENCELLULAR=y
+CONFIG_FSP_FILE="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fsp/baytrail/BAYTRAIL_FSP.fd"
+CONFIG_CBFS_SIZE=0x003effc0
+CONFIG_HAVE_IFD_BIN=y
+CONFIG_HAVE_ME_BIN=y
+CONFIG_FMDFILE="src/mainboard/$(CONFIG_MAINBOARD_DIR)/vboot-16M.fmd"
+CONFIG_VBOOT=y
+CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fd_16M.bin"
+CONFIG_NO_POST=y
+CONFIG_COREBOOT_ROMSIZE_KB_16384=y
+CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"
+CONFIG_HAVE_FSP_BIN=y
+CONFIG_NO_GFX_INIT=y
+# CONFIG_DRIVERS_INTEL_WIFI is not set
+CONFIG_DEFAULT_CONSOLE_LOGLEVEL_8=y
+CONFIG_PAYLOAD_NONE=y
+```
+
+##### release config 16MB
+```
+CONFIG_VENDOR_OPENCELLULAR=y                                                                                                                                                                                                                 
+CONFIG_FSP_FILE="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fsp/baytrail/BAYTRAIL_FSP.fd"
+CONFIG_CBFS_SIZE=0x003effc0
+CONFIG_HAVE_IFD_BIN=y
+CONFIG_HAVE_ME_BIN=y
+CONFIG_FMDFILE="src/mainboard/$(CONFIG_MAINBOARD_DIR)/vboot-16M.fmd"
+# CONFIG_DRIVERS_UART_8250IO is not set
+CONFIG_VBOOT=y
+CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fd_16M.bin"
+CONFIG_NO_POST=y
+CONFIG_COREBOOT_ROMSIZE_KB_16384=y
+CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"
 CONFIG_LOCK_MANAGEMENT_ENGINE=y
 CONFIG_HAVE_FSP_BIN=y
 CONFIG_NO_GFX_INIT=y
