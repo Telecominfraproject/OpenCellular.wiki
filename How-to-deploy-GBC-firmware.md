@@ -96,7 +96,17 @@ CONFIG_DEFAULT_CONSOLE_LOGLEVEL_6=y
 CONFIG_PAYLOAD_NONE=y
 ```
 
-Write the configuration to the .config file in the coreboot root directory and then execute make menuconfig and save the configuration.
+Write the configuration to the .config file in the coreboot root directory and run:
+```bash
+make menuconfig
+```
+
+### Building the Image
+
+```bash
+make
+```
+Afterwards you can create production keys and sign the image, for more information take a peek at the coreboot howto.
 
 ## Build a Elgon image
 
