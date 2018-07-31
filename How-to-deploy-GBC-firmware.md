@@ -8,12 +8,12 @@ Coreboot is duplicated in the Open Cellular github repository under firmware/cor
 
 
 ## How To's
-- [How to coreboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
-- [How to LinuxBoot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-LinuxBoot%3F)
-- [How to systemboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot)%3F)
+- [How to coreboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot)
+- [How to LinuxBoot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-LinuxBoot)
+- [How to systemboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot))
 
 ## Build a Rotundu image
-In order to build the image follow the setup instructions in - [How to coreboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot%3F)
+In order to build the image follow the setup instructions in - [How to coreboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot)
 
 ### Put the binaries in the right place
 You will need binaries which should be stored under 3rdparty/blobs/mainboard/opencellular/<board>
