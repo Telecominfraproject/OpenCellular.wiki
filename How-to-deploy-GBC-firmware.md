@@ -124,7 +124,7 @@ Can be enabled via Payload -> LinuxBoot in the coreboot menuconfig:
 ```bash
 make
 ```
-Afterwards you can create production keys, sign the image and flash it on the SPI flash. More information can be found at the coreboot howto.
+Afterwards you can create production keys, sign the image and flash it on the SPI flash. More information can be found at the [coreboot howto.](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot)
 
 ## Build a Elgon image
 
