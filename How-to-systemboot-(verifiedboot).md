@@ -1,5 +1,5 @@
 # systemboot
-SystemBoot is a distribution for LinuxBoot to create a system firmware + bootloader. It is based on u-root. The provided programs are:
+SystemBoot is a distribution for LinuxBoot to create a system firmware + bootloader. It is based on LinuxBoot u-root. The provided programs are:
 
 -   `netboot`: a network boot client that uses DHCP and HTTP to get a boot program based on Linux, and uses kexec to run it
 -   `localboot`: a tool that finds bootable kernel configurations on the local disks and boots them
