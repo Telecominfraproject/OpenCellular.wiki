@@ -119,6 +119,8 @@ Can be enabled via Payload -> LinuxBoot in the coreboot menuconfig:
 
 #### Systemboots VerifiedBoot payload
 
+The process is complex see the [verified boot documentation.](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot))
+
 ### Build the Image
 
 ```bash
