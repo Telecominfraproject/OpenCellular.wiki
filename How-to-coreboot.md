@@ -3,7 +3,7 @@ Any Linux OS should work but starting with an Ubuntu 16.04/18.04 should be fine.
 
 #### Install missing dependencies
 ```bash
-sudo apt-get install -y bison build-essential curl flex git gnat-5 libncurses5-dev m4 zlib1g-dev libgmp-dev libcrypto-dev
+sudo apt-get install -y bison build-essential curl flex git gnat-5 libncurses5-dev m4 zlib1g-dev libgmp-dev libcrypto-dev u-boot-tools
 ```
 
 #### Required Tools
