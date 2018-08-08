@@ -104,6 +104,7 @@ flashrom --fmap -i RW_SECTION_B -w coreboot.rom
 For coreboot firmware boot options are implemented through VPD.
 Now if we want to write some boot options from the OS in order to
 describe the boot setup. VPD does not support error correction or checksums!
+For more documentation about VPD, refer to their [official guide.](https://chromium.googlesource.com/chromiumos/platform/vpd/)
 
 ##### Add RO VPD entries to file
 
