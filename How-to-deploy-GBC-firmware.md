@@ -123,9 +123,16 @@ The process is complex, see the [verified boot documentation.](https://github.co
 
 ### Build the Image
 
+##### Non LinuxBoot payload
 ```bash
 make
 ```
+
+##### LinuxBoot payload
+```bash
+LINUXBOOT_COMPILE=/absolute/path/to/your/arch-gcc-compiler- make
+```
+
 Afterwards you can create production keys, sign the image and flash it on the SPI flash. More information can be found at the [coreboot howto.](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot)
 
 ## Build a Elgon image
