@@ -1,4 +1,4 @@
-# LinuxBoot
+# [LinuxBoot](www.linuxboot.org)
 ![](https://d33wubrfki0l68.cloudfront.net/fb5faff7373a56066d127aac1a207f2bf3d0381b/02f35/images/linuxboot_info.png)
 
 LinuxBoot is a firmware for modern servers that replaces specific firmware functionality like the UEFI DXE phase with a Linux kernel and runtime.
