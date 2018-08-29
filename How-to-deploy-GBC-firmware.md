@@ -114,11 +114,17 @@ Can be enabled via Payload -> Seabios in the coreboot menuconfig:
 #### LinuxBoot payload
 Can be enabled via Payload -> LinuxBoot in the coreboot menuconfig:
 
+##### Serial Console
+
+##### Compilation with external toolchain
+
+
+
 ![](https://github.com/Telecominfraproject/OpenCellular/wiki/linuxboot_payload.png)
 
-#### Systemboots VerifiedBoot payload
+#### Systemboot payload
 
-The process is complex, see the [verified boot documentation.](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-systemboot-(verifiedboot))
+The process is complex, see the [systemboot documentation.](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-use-systemboot)
 
 ### Build the Image
 
