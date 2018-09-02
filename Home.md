@@ -12,7 +12,7 @@ New here? Here are some links to get you started:
 * Read about OpenCellular [Grant program](http://oc.telecominfraproject.com/opencellular-grant-program/). 
 * Watch presentation from OpenCellular workshops.
 * Read our contribution guide and license terms
-* Connect with others, learn and discuss ideas at the [OpenCellular Forum](ocforum.telecominfraproject.com (http://ocforum.telecominfraproject.com/))
+* Connect with others, learn and discuss ideas at the [OpenCellular Forum](http://ocforum.telecominfraproject.com (http://ocforum.telecominfraproject.com/))
 
 
 Looking to participate in any upcoming beta trials, purchase individual module(s) or complete OpenCellular platform? Check out I am Interested, now what?.  
