@@ -6,7 +6,7 @@
 * Explore OpenCellular [homepage](oc.telecominfraproject.com) and TIP [project group page](https://www.telecominfraproject.com/opencellular-wireless-access-platform-design/). 
 * Explore the OpenCellular, this wiki, including the hardware and software architecture
 * Read about OpenCellular [Grant program](http://oc.telecominfraproject.com/opencellular-grant-program/). 
-* Watch presentation from OpenCellular workshops.
+* Watch presentation from [OpenCellular Workshop](https://github.com/Telecominfraproject/OpenCellular/wiki/OpenCellular-Workshops).
 * Read our contribution guide and license terms
 * Connect with others, learn and discuss ideas at the [OpenCellular Forum](ocforum.telecominfraproject.com (http://ocforum.telecominfraproject.com/))
 
