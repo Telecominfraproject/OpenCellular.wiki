@@ -11,7 +11,6 @@ In many cellular network deployments, specially in rural area, the cost of the c
 [//]: ![](./images/OC_deployment_model.png)
 
 <center><img src="./images/OC_deployment_model.png" width="400" height="275"></center>
-<center> OpenCellular deployment model </center>
 
 * **Modular design** to enabling various capacity and coverage for existing and forthcoming cellular, wireless standards and functionality.
 
@@ -20,7 +19,6 @@ In many cellular network deployments, specially in rural area, the cost of the c
 * **Scalable** solution for various population densities — for communities as small as a few hundred people.
 
 <center><img src="./images/Pamoja-installation-2.jpg" width=450, height=300 > </center>
-<center> Community deployment </center>
 
 * **Lower TCO**, CAPEX and OPEX, for rural areas low ARPU to enable broader range of business models including traditional and community-focused.
 

@@ -3,9 +3,9 @@ Place for the OpenCellular community to learn about the technology, access to do
 
 ## Getting Started
 New here? Here are some links to get you started:
-* [What is OpenCellular](https://github.com/Telecominfraproject/OpenCellular/wiki/what-is-OpenCellular.md)
+* [What is OpenCellular](https://github.com/Telecominfraproject/OpenCellular/wiki/what-is-OpenCellular)
 * Explore OpenCellular [homepage](http://oc.telecominfraproject.com) and TIP/OC [project group page](https://www.telecominfraproject.com/opencellular-wireless-access-platform-design/)
-* Find more about the OC project [working groups](https://github.com/Telecominfraproject/OpenCellular/wiki/OC-project-group.md)
+* Find more about the OC project [working groups](https://github.com/Telecominfraproject/OpenCellular/wiki/OC-project-group)
 * Explore OpenCellular hardware and software architecture
 * Read about OpenCellular [grant program](http://oc.telecominfraproject.com/opencellular-grant-program/)
 * Watch presentations from OpenCellular [workshops](https://github.com/Telecominfraproject/OpenCellular/wiki/OpenCellular-Workshops)
