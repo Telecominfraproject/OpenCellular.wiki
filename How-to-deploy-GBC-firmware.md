@@ -2,7 +2,10 @@
 
 Open Cellular platforms use coreboot to initialize hardware and LinuxBoot to boot the target OS.
 
-coreboot (https://www.coreboot.org (http://coreboot.org/)) is a small firmware core that is used to initialize critical hardware components, such as processor and DRAM. After hardware is sufficiently initialized, coreboot will load an embedded “payload” into memory and execute it. The payload used in Open Cellular is LinuxBoot (https://www.linuxboot.org (https://www.linuxboot.org/)) which consists of a Linux kernel and an initramfs (an embedded environment) that serves to load the final OS target from either local storage or via network.
+coreboot (https://www.coreboot.org (http://coreboot.org/)) is a small firmware core that is used to initialize critical hardware components, such as processor and DRAM.
+On AARCH64 coreboot can be seen as BL1 and BL31.
+
+After hardware is sufficiently initialized, coreboot will load an embedded “payload” into memory and execute it. The payload used in Open Cellular is LinuxBoot (https://www.linuxboot.org (https://www.linuxboot.org/)) which consists of a Linux kernel and an initramfs (an embedded environment) that serves to load the final OS target from either local storage or via network.
 
 Coreboot is duplicated in the Open Cellular github repository under firmware/coreboot: https://github.com/Telecominfraproject/OpenCellular/tree/master/firmware/coreboot
 
@@ -140,11 +143,14 @@ LINUXBOOT_COMPILE=/absolute/path/to/your/arch-gcc-compiler- make
 
 Afterwards you can create production keys, sign the image and flash it on the SPI flash. More information can be found at the [coreboot howto.](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot)
 
-## Build a Elgon image
+## Build an Elgon image
 In order to build the image follow the setup instructions in - [How to coreboot](https://github.com/Telecominfraproject/OpenCellular/wiki/How-to-coreboot)
 
 ### Set the config
-Choose one of the matching configs in release/dev mode depending on the SPI flash size.
+Choose one of the matching configs in release/dev mode.
+
+### Put the binaries in the right place
+You will need a compiled devicetree blob. The DTS is under version control at `src/mainboard/opencellular/elgon/gbcv2.dts`. Compile it using `dtc` and place it as `3rdparty/blobs/mainboard/opencellular/elgon/gbcv2.dtb`
 
 ##### dev config
 ```
@@ -162,6 +168,7 @@ CONFIG_CAVIUM_BDK_VERBOSE_PCIE=y
 CONFIG_CAVIUM_BDK_VERBOSE_PHY=y
 CONFIG_CONSOLE_CBMEM_BUFFER_SIZE=0x80000
 CONFIG_BOARD_OPENCELLULAR_ELGON=y
+CONFIG_LINUXBOOT_DTB_FILE="3rdparty/blobs/mainboard/opencellular/elgon/gbcv2.dtb"
 ```
 
 ##### release config
@@ -174,6 +181,7 @@ CONFIG_NO_POST=y
 CONFIG_CONSOLE_CBMEM_BUFFER_SIZE=0x80000
 CONFIG_DEFAULT_CONSOLE_LOGLEVEL_6=y
 CONFIG_BOARD_OPENCELLULAR_ELGON=y
+CONFIG_LINUXBOOT_DTB_FILE="3rdparty/blobs/mainboard/opencellular/elgon/gbcv2.dtb"
 ```
 
 
