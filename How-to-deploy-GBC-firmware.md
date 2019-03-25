@@ -25,80 +25,63 @@ in the coreboot root directory.
 ### Set the config
 Choose one of the matching configs in release/dev mode depending on the SPI flash size.
 
-##### dev config 8MB
+##### config 8MB
 ```
+CONFIG_USE_OPTION_TABLE=y
 CONFIG_VENDOR_OPENCELLULAR=y
-CONFIG_FSP_FILE="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fsp/baytrail/BAYTRAIL_FSP.fd"
+CONFIG_FSP_FILE="3rdparty/blobs/mainboard/opencellular/rotundu/fsp/baytrail/BAYTRAIL_FSP.fd"
 CONFIG_VBOOT=y
-CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fd_8M.bin"
+CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/opencellular/rotundu/fd_8M.bin"
+CONFIG_ME_BIN_PATH="3rdparty/blobs/mainboard/opencellular/rotundu/me.bin"
 CONFIG_HAVE_IFD_BIN=y
 CONFIG_BOARD_OPENCELLULAR_ROTUNDU=y
-CONFIG_NO_POST=y
-CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"
+CONFIG_PCIEXP_L1_SUB_STATE=y
+CONFIG_PCIEXP_ASPM=y
+CONFIG_PCIEXP_COMMON_CLOCK=y
+CONFIG_PCIEXP_CLK_PM=y
+CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"
 CONFIG_HAVE_FSP_BIN=y
 CONFIG_HAVE_ME_BIN=y
+CONFIG_DO_NOT_TOUCH_DESCRIPTOR_REGION=y
 CONFIG_NO_GFX_INIT=y
-# CONFIG_DRIVERS_INTEL_WIFI is not set
-CONFIG_DEFAULT_CONSOLE_LOGLEVEL_8=y
-```
-
-##### release config 8MB
-```
-CONFIG_VENDOR_OPENCELLULAR=y
-CONFIG_FSP_FILE="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fsp/baytrail/BAYTRAIL_FSP.fd"
-# CONFIG_DRIVERS_UART_8250IO is not set
-CONFIG_VBOOT=y
-CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fd_8M.bin"
-CONFIG_HAVE_IFD_BIN=y
-CONFIG_BOARD_OPENCELLULAR_ROTUNDU=y
-CONFIG_NO_POST=y
-CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"
-CONFIG_LOCK_MANAGEMENT_ENGINE=y
-CONFIG_HAVE_FSP_BIN=y
-CONFIG_HAVE_ME_BIN=y
-CONFIG_NO_GFX_INIT=y
-# CONFIG_DRIVERS_INTEL_WIFI is not set
+CONFIG_VPD=y
+CONFIG_VBOOT_MEASURED_BOOT=y
+CONFIG_VBOOT_MEASURED_BOOT_FMAP_RUNTIME_DATA="RW_MRC_CACHE"
+CONFIG_VBOOT_SLOTS_RW_AB=y
 CONFIG_DEFAULT_CONSOLE_LOGLEVEL_6=y
+CONFIG_NO_POST=y
+CONFIG_SEABIOS_ADD_SERCON_PORT_FILE=y
 ```
 
-##### dev config 16MB
+##### config 16MB
 ```
+CONFIG_USE_OPTION_TABLE=y
 CONFIG_VENDOR_OPENCELLULAR=y
-CONFIG_FSP_FILE="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fsp/baytrail/BAYTRAIL_FSP.fd"
-CONFIG_VBOOT=y
+CONFIG_FSP_FILE="3rdparty/blobs/mainboard/opencellular/rotundu/fsp/baytrail/BAYTRAIL_FSP.fd"
 CONFIG_CBFS_SIZE=0x003effc0
-CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fd_8M.bin"
-CONFIG_HAVE_IFD_BIN=y
-CONFIG_BOARD_OPENCELLULAR_ROTUNDU=y
-CONFIG_NO_POST=y
-CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"
-CONFIG_HAVE_FSP_BIN=y
-CONFIG_HAVE_ME_BIN=y
-CONFIG_NO_GFX_INIT=y
-# CONFIG_DRIVERS_INTEL_WIFI is not set
-CONFIG_DEFAULT_CONSOLE_LOGLEVEL_8=y
-CONFIG_COREBOOT_ROMSIZE_KB_16384=y
-```
-
-##### release config 16MB
-```
-CONFIG_VENDOR_OPENCELLULAR=y
-CONFIG_FSP_FILE="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fsp/baytrail/BAYTRAIL_FSP.fd"
-# CONFIG_DRIVERS_UART_8250IO is not set
+CONFIG_FMDFILE="src/mainboard/$(CONFIG_MAINBOARD_DIR)/vboot-16M.fmd"
 CONFIG_VBOOT=y
-CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/$(MAINBOARDDIR)/fd_8M.bin"
+CONFIG_IFD_BIN_PATH="3rdparty/blobs/mainboard/opencellular/rotundu/fd_16M.bin"
+CONFIG_ME_BIN_PATH="3rdparty/blobs/mainboard/opencellular/rotundu/me.bin"
 CONFIG_HAVE_IFD_BIN=y
 CONFIG_BOARD_OPENCELLULAR_ROTUNDU=y
-CONFIG_NO_POST=y
-CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"
-CONFIG_LOCK_MANAGEMENT_ENGINE=y
+CONFIG_PCIEXP_L1_SUB_STATE=y
+CONFIG_COREBOOT_ROMSIZE_KB_16384=y
+CONFIG_PCIEXP_ASPM=y
+CONFIG_PCIEXP_COMMON_CLOCK=y
+CONFIG_PCIEXP_CLK_PM=y
+CONFIG_CPU_MICROCODE_HEADER_FILES="3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M013067222D.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130673321.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130678815.h 3rdparty/blobs/mainboard/opencellular/rotundu/cpu/baytrail/microcode/M0130679901.h"
 CONFIG_HAVE_FSP_BIN=y
 CONFIG_HAVE_ME_BIN=y
+CONFIG_DO_NOT_TOUCH_DESCRIPTOR_REGION=y
 CONFIG_NO_GFX_INIT=y
-# CONFIG_DRIVERS_INTEL_WIFI is not set
+CONFIG_VPD=y
+CONFIG_VBOOT_MEASURED_BOOT=y
+CONFIG_VBOOT_MEASURED_BOOT_FMAP_RUNTIME_DATA="RW_MRC_CACHE"
+CONFIG_VBOOT_SLOTS_RW_AB=y
 CONFIG_DEFAULT_CONSOLE_LOGLEVEL_6=y
-CONFIG_CBFS_SIZE=0x003effc0
-CONFIG_COREBOOT_ROMSIZE_KB_16384=y
+CONFIG_NO_POST=y
+CONFIG_SEABIOS_ADD_SERCON_PORT_FILE=y
 ```
 
 Write the configuration to the .config file in the coreboot root directory and run:
